@@ -1,0 +1,27 @@
+/* src/components/Bio/Bio.module.css */
+.bio p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: rgba(248, 245, 238, 0.8);
+  margin-bottom: var(--space-md);
+}
+
+.bioTitle {
+  font-family: var(--f-display);
+  font-size: 4rem;
+  color: var(--c-ember);
+  margin-bottom: var(--space-md);
+}
+
+.contactInfo {
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--c-bone);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-top: 2rem;
+}

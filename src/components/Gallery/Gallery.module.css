@@ -1,0 +1,30 @@
+/* src/components/Gallery/Gallery.module.css */
+.gallerySection {
+  margin-bottom: var(--space-xl);
+}
+
+.galleryHeader {
+  display: inline-block;
+  font-family: var(--f-sans);
+  font-weight: 900;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--c-ember);
+  margin-bottom: var(--space-lg);
+  font-size: 1.2rem;
+  border-bottom: 2px solid var(--c-rust);
+  padding-bottom: var(--space-sm);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 4rem 2rem;
+}
+
+@media (max-width: 1024px) {
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

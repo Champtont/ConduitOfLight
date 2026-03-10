@@ -1,0 +1,60 @@
+/* src/components/Header/Header.module.css */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-xl);
+  mix-blend-mode: difference;
+}
+
+.logo {
+  font-size: 3rem;
+  margin: 0;
+}
+
+.nav {
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.navLink {
+  color: var(--c-ember);
+  text-decoration: none;
+  font-weight: 900;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--c-bone);
+  transition: width 0.3s ease;
+}
+
+.navLink:hover {
+  color: var(--c-bone);
+}
+
+.navLink:hover::after {
+  width: 100%;
+}
+
+.cartLink {
+  color: var(--c-ember);
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-md);
+  }
+}

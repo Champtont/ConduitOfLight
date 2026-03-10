@@ -1,0 +1,35 @@
+/* src/components/Hero/Hero.module.css */
+.hero {
+  margin-bottom: 8rem;
+  max-width: 1200px;
+}
+
+.heroTitle {
+  font-size: clamp(6rem, 15vw, 14rem);
+  margin-bottom: var(--space-md);
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.heroMeta {
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--c-bone);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+@media (max-width: 1024px) {
+  .heroTitle {
+    font-size: 8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 5rem;
+  }
+}

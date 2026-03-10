@@ -1,0 +1,74 @@
+/* src/components/ContactForm/ContactForm.module.css */
+.contactSection {
+  /* inherits grid cell from parent */
+}
+
+.contactTitle {
+  font-family: var(--f-display);
+  font-size: 4rem;
+  color: var(--c-ember);
+  margin-bottom: var(--space-md);
+  white-space: pre-line;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.inputGroup {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  border-bottom: 2px solid var(--c-rust);
+  color: var(--c-bone);
+  padding: var(--space-sm) 0;
+  font-family: var(--f-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+
+.input:focus {
+  border-bottom-color: var(--c-ember);
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.label {
+  position: absolute;
+  top: var(--space-sm);
+  left: 0;
+  font-size: 0.85rem;
+  font-weight: 900;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  pointer-events: none;
+  transition: all 0.3s ease;
+}
+
+.input:focus + .label,
+.input:not(:placeholder-shown) + .label {
+  top: -20px;
+  font-size: 0.7rem;
+  color: var(--c-ember);
+}
+
+.successMessage {
+  font-family: var(--f-display);
+  font-size: 2rem;
+  color: var(--c-ember);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: var(--space-lg) 0;
+}
